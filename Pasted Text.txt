@@ -1,0 +1,51 @@
+/home/rishit/Documents/codes/.venv/bin/python "/home/rishit/Documents/codes/lstm(doa)/dataset_analysis.py"
+
+Processing phase_calibration_-10deg_6min.csv
+Angle: -10° | R: 0.9991 | Var: 0.0009 | KDE Peaks: 10
+
+Processing phase_calibration_-20deg_6min.csv
+Angle: -20° | R: 0.9939 | Var: 0.0061 | KDE Peaks: 5
+
+Processing phase_calibration_-30deg_6min.csv
+Angle: -30° | R: 0.9506 | Var: 0.0494 | KDE Peaks: 4
+
+Processing phase_calibration_-40deg_6min.csv
+Angle: -40° | R: 0.9991 | Var: 0.0009 | KDE Peaks: 6
+
+Processing phase_calibration_-60deg_6min.csv
+Angle: -60° | R: 0.9961 | Var: 0.0039 | KDE Peaks: 10
+
+Processing phase_calibration_10deg_6min.csv
+Angle: 10° | R: 0.9983 | Var: 0.0017 | KDE Peaks: 4
+
+Processing phase_calibration_20deg_6min.csv
+Angle: 20° | R: 0.9996 | Var: 0.0004 | KDE Peaks: 3
+
+Processing phase_calibration_30deg_6min.csv
+Angle: 30° | R: 0.9992 | Var: 0.0008 | KDE Peaks: 3
+
+Processing phase_calibration_40deg_6min.csv
+Angle: 40° | R: 0.9988 | Var: 0.0012 | KDE Peaks: 9
+
+Processing phase_calibration_60deg_6min.csv
+Angle: 60° | R: 0.9955 | Var: 0.0045 | KDE Peaks: 5
+
+===== FULL SUMMARY TABLE =====
+   Angle  Circular Mean (deg)  Circular Variance         R  KDE Peaks
+4    -60            14.321243           0.003904  0.996096         10
+3    -40            97.875912           0.000855  0.999145          6
+2    -30           152.239387           0.049378  0.950622          4
+1    -20           139.783455           0.006066  0.993934          5
+0    -10          -152.864938           0.000869  0.999131         10
+5     10          -110.435680           0.001710  0.998290          4
+6     20           -68.614175           0.000378  0.999622          3
+7     30           -76.163163           0.000811  0.999189          3
+8     40           -53.204241           0.001226  0.998774          9
+9     60           -32.762591           0.004462  0.995538          5
+
+✅ ALL DONE.
+   • 65 PNG plots saved in folder: doa_analysis_plots/
+   • Fig6_R_vs_Angle.png (ready for LaTeX)
+   • circular_stats_summary.csv
+   • Summary table printed above
+(.venv) rishit@rishit-Alienware-x14:~/Documents/codes$ 
