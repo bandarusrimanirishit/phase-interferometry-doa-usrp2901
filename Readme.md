@@ -8,6 +8,9 @@
 
 ## Overview
 
+![Bench View](images/bench_view.jpg)
+*Figure: Bench view of the USRP 2901 radios and synchronization setup.*
+
 This repository contains **all datasets, processing scripts, analysis code, and the complete real-time pipeline** for experimental direction-of-arrival (DOA) estimation using phase interferometry with coherent software-defined radios.
 
 ### Key Highlights
@@ -40,6 +43,13 @@ This repository contains **all datasets, processing scripts, analysis code, and 
 
 ## Hardware Requirements
 
+![Lab Overview](images/lab_overview.jpg)
+*Figure: Overview of the USRP testbed in the lab environment.*
+
+![Setup 1](images/setup_image_1.jpeg)
+![Setup 2](images/setup_image_2.jpeg)
+*Figure: Additional views of the equipment setup.*
+
 ### Essential Components
 
 - **2 × NI USRP-2901** (one transmitter, one dual-channel receiver)
@@ -56,6 +66,8 @@ This repository contains **all datasets, processing scripts, analysis code, and 
   - Mounted on wall, spaced **exactly 18 cm** (λ/2 at 833 MHz)
   - Frequency coverage: 800–900 MHz
   - Directivity: ±90° horizontal, ±60° vertical
+
+  ![Antenna Closeup](images/antenna_closeup.jpg)
 
 - **Standard Laptop**
   - USB 3.0 port (for USRP connection)
@@ -271,6 +283,9 @@ python rx_doa_ml.py
    - Updates live polar plot showing estimated DOA
    - Logs results to `doa_log.csv`
 
+![Live DOA Polar Plot](images/zero_degrees_compass_output.png)
+*Figure: Live polar plot visualization showing estimated DOA against ground truth.*
+
 **Log File Columns** (`doa_log.csv`):
 - `session_id` — Unix timestamp of session start
 - `ground_truth` — Ground-truth angle (°)
@@ -290,6 +305,9 @@ python rx_doa_ml.py
 
 ### Offline Phase Stability (Table 1: Circular Statistics)
 
+![Resultant Vector Length vs Angle](images/Fig6_R_vs_Angle.png)
+*Figure: Resultant vector length (R) and Kernel Density peaks across all measured angles.*
+
 | Metric | Value |
 |--------|-------|
 | R (Resultant Vector Length) | ≥ 0.95 for 14/15 angles |
@@ -304,6 +322,12 @@ python rx_doa_ml.py
 - Hanning windowing and DC removal
 
 ### Live Hardware Performance (Table 2: Error Statistics)
+
+![Live Estimation vs Ground Truth](images/Fig7_Live_Classical_ML_vs_GT.png)
+*Figure: Real-time Classical and ML DOA estimation vs. Ground Truth.*
+
+![Mean Absolute Error](images/Fig8_MAE_Classical_vs_ML.png)
+*Figure: Mean Absolute Error (MAE) comparison across angles.*
 
 #### Classical Interferometry
 - **Near broadside (0°)**: MAE = 2.32°
@@ -321,6 +345,9 @@ python rx_doa_ml.py
 ---
 
 ## Methodology Highlights
+
+![Geometry Setup](images/geometry_setup.png)
+*Figure: Geometric setup for phase interferometry.*
 
 ### System Architecture
 - **Transmitter**: Continuous narrowband tone (100 kHz baseband offset)
